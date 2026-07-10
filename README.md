@@ -47,7 +47,7 @@ python ez.py https://www.kordoz.com/x0vrxk57ein/b/kordoz/3465427
 ## Crédit 
 
 Fexini team 
-**[Fexini](https://fexini.net/)
+[Fexini](https://fexini.net/)
 
 
 
